@@ -6,7 +6,8 @@ A PyTorch-based binary image classification project that distinguishes between c
 
 
 
-![Result](result.jpg)
+<img width="1262" height="632" alt="image" src="https://github.com/user-attachments/assets/78ba39d3-9bf4-4c20-9be5-18a84ec267f2" />
+
 
 
 **Supporting YouTube Videos:**
